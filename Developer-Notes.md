@@ -50,7 +50,26 @@ There are two parts to an aircraft.
 
 ## Custom Aircraft Class
 
-Later.
+To handle a new aircraft, create a folder, example `myacf`.
+Inside that folder, create a new folder with the same name `myacf`.
+
+Inside that folder, first add an empty file named `__init__.py`.
+
+You can then add in that folder any python script file and Yaml-formatted
+aircraft configuration file.
+Aircraft configuration files MUST have extension `.yaml`.
+
+Aircraft python script files must derive from `winning.helpers.aircraft.Aircraft` class
+to be taken into account by `winwing-cli`.
+
+To take into account the new aircraft, start `winning-cli` and supply the folder
+as an extension:
+
+```
+winwing-cli --extension myacf
+```
+
+You can supply more than one extension to load.
 
 ## Custom Configuration Data File
 
@@ -87,4 +106,21 @@ Please submit a pull request on github to do so.
 
 # Adding a new Device
 
-Later.
+To add a new device, create a folder, example `mydevice`.
+Inside that folder, create a new folder with the same name `mydevice`.
+
+Inside that folder, first add an empty file named `__init__.py`.
+
+You can then add in that folder any python script file.
+
+Device python script files must derive from `winning.devices.WinwingDevice` class
+to be taken into account by `winwing-cli`.
+
+To take into account the new device, start `winning-cli` and supply the folder
+as an extension:
+
+```
+winwing-cli --extension mydevice
+```
+
+You can supply more than one extension to load.
