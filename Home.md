@@ -79,6 +79,14 @@ on the MCDU display.
 
 This script only allows for known (devices, aircrafts) combination.
 
+## Winwing-cli application is missing?
+
+If the `winning-cli` application is not installed, winding-cli can be started with the following script:
+
+```
+from winwing.cli import main
+main()
+```
 
 # Development
 
